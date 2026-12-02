@@ -2,7 +2,7 @@
 layout: page
 title: about me
 subtitle: “I think where I am not, therefore I am where I do not think. I am not whenever I am the plaything of my thought; I think of what I am where I do not think to think.” ― Jacques Lacan
-permalink: /about/
+permalink: /
 ---
 <img src="/Images/aboutmephoto.png" alt="A photo of Kayte" style="width: 500px;">
 
