@@ -2,7 +2,7 @@
 layout: post
 title:  "Why do you do what you do?"
 subtitle: ""
-date:   2026-1-10 23:56:45
+date:   2026-01-10 23:56:45
 categories: [tool]
 ---
 
