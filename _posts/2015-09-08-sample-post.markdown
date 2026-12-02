@@ -1,12 +1,14 @@
 ---
 layout: post
-title:  "Why do you do what you do?"
+title:  "'Why do you do what you do?' - a self reflection essay"
 subtitle: ""
 date:   2026-01-10 23:56:45
 categories: [tool]
 ---
 
 The following is an essay that encompasses the motivation for everything I do. 
+
+<img src="/Images/kayteanddad.png" alt="Kayte's Dad" style="max-width: 100%; width: 400px;">
 
 “Time begins on the first word!” Kicking off debates, I navigate the interplay of Deleuzian and Guattarian ethics—relishing every philosophical, ethical, and utilitarian argument. My love for debate stems from deep conversations with my dad, where dinner-table talks taught me to listen and critically challenge the rules around me. I marvelled at how seamlessly human brains transition between thoughts, how rapid-fire information retrieval is irresistibly powerful.
 
