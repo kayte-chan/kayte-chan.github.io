@@ -1,26 +1,54 @@
 ---
 layout: post
-title:  "Welcome to Jekyll!"
-subtitle: "Feel home!"
-date:   2015-09-06 23:34:01
+title:  "The Gap: A Socially Modelled Analysis of Endometriosis"
+subtitle: "a case study of endometriosis and it’s interaction under a sociological model, written for SOC-220 @ Northwestern"
+date:   2026-10-30 23:34:01
 categories: [design, tool]
 ---
-You’ll find this post in your `_posts` directory. Go ahead and edit it and re-build the site to see your changes. You can rebuild the site in many different ways, but the most common way is to run `jekyll serve`, which launches a web server and auto-regenerates your site when a file is updated.
+For a girl growing up with endometriosis, tissue inflammation, permanent tissue scarring, and GI degradation are synonymous with womanhood. Yet for a boy of the same age to experience the same pain is an emergency that requires immediate care. The horrific experiences of around 1 in 10 women globally challenge the mainstream narrative surrounding the rise of women’s health advocacy and ask a key question: why is endometriosis care, despite new advocacy combatting patriarchy in medicine, still severely disjointed and irrevocably unchanged?
 
-To add new posts, simply add a file in the `_posts` directory that follows the convention `YYYY-MM-DD-name-of-post.ext` and includes the necessary front matter. Take a look at the source for this post to get an idea about how it works.
+This was a question in my recent sociology course at Northwestern that we were tasked with answering. While traditional medical models of pathology locate illness and disease within the individual body, the social model of pathology finds that culture and societal structures influence health outcomes. Enforced by medical professionals and local communities, the model further finds that institutions ultimately make impairments (one’s biological health condition) incompatible with everyday life (Shakespeare 2006, 3).
 
-Jekyll also offers powerful support for code snippets:
+In the context of endometriosis, the disparity between how society treats female conditions and how medicine approaches their biological condition requires a sociological framing to answer why patients share painful experiences with endometriosis. Endometriosis care fails women because the patient is placed in two contradictory frames. Socially, women’s health is treated differently, defined by their functional utility to society, while medically, women’s health and endometriosis are approached through a projection of the male body. This gap ultimately places women in a state of limbo and ostracism, which explains why a social model of pathology, one that can examine cultural ignorance alongside science, can explain why endometriosis care stagnates despite increasing advocacy.
 
-{% highlight ruby %}
-def print_hi(name)
-  puts "Hi, #{name}"
-end
-print_hi('Tom')
-#=> prints 'Hi, Tom' to STDOUT.
-{% endhighlight %}
+The case study of disabled mothers demonstrates that women are differentiated and defined by society’s patriarchal expectations, framing their functional utility as a prior obligation to their personal health. Sociologist Angela Frederick uses the idea of the normalcy project to describe how disabled mothers receive care that centers more on a healthy child than on the patient. The normalcy project is a political agenda in which doctors, institutions, and cultural communities project a uniform ideal body onto the patient (Frederick 2017, 76). In “Women with disabilities negotiate scientific Motherhood”, Frederick explains that the metric of a healthy delivery is a qualified performance metric. Abnormality must be eradicated, and a mother’s health is compared to an idealized body based on their performance as a “perfectly normal reproducer” rather than their needs as a patient (Frederick 2017, 75-76). Framing women’s baseline as a perfectly normal reproducer homogenizes every patient through a process-focused health standard that limits care and forces an idealized narrative around successful birth. The expectations benefit a social doctrine of family and stability. Women’s individualism, disabilities, and social intersections are not only deemed irrelevant to pregnancy but to their medical identity, and women’s contribution to reproduction is deemed the only significant factor. Women’s bodies are therefore differentiated from the male body, serving a whole new relational and hierarchical role of a caregiver.
 
-Check out the [Jekyll docs][jekyll] for more info on how to get the most out of Jekyll. File all bugs/feature requests at [Jekyll’s GitHub repo][jekyll-gh]. If you have questions, you can ask them on [Jekyll’s dedicated Help repository][jekyll-help].
+The cultural expectations that shape disabled mothers also frame treatment by treating endometriosis as congruent with womanhood. Endometriosis often has a delayed diagnosis due to both a lack of patient advocacy and institutional barriers. Under a medicalized approach to pathology, misdiagnosis can be attributed to epistemic gaps and technical limitations, such as a lack of resources surrounding endometriosis or large laparoscopies for conclusiveness. However, the social model through the normalcy project illuminates a self-reinforcing ideology that gynecological and GI symptoms are inevitable.
 
-[jekyll]:      http://jekyllrb.com
-[jekyll-gh]:   https://github.com/jekyll/jekyll
-[jekyll-help]: https://github.com/jekyll/jekyll-help
+As reporter Bojana Ko writes in her reflection on endometriosis: “I thought all that pain was just a part of being female. In fact, that’s what I was told by medical professionals” (2020). Medical professionals and the support system around them encourage women to hide their pain. The normalcy project, in centering the female ideal body around childbirth, reapplies the same narrative that prioritizing quality makes gynecological and GI pain inevitable. Women’s endometriosis symptoms are therefore justified as innately womanly, creating Ko’s fallacy that pain was natural.
+
+Furthermore, Ko’s perspective explains medical pathology’s responses to poor endometriosis care, knowledge gaps, and technical limitations under a social model. The normalcy project, as a distal cause for endometriosis, makes biological conditions like endometriosis unlivable and becomes an impairment, where women are subjected to pain and ignore seeking treatment under the rationale that pain is intrinsic to becoming a woman, to preserve their reproductive ability.
+
+The delayed, disjointed approach to diagnosing endometriosis shows that male-derived medical knowledge is institutionally treated as universally applicable. In her case study, reporter Sarah Berg notes that getting a formal endometriosis diagnosis requires decades of disjointed referrals and a trial-and-error approach that can take over 10 years, including invasive laparoscopy (2026). Although these barriers may initially reflect technological limitations in endometriosis diagnosis, author Rita Dexter argues that institutionalized norms make them irresolvable. Dexter presents buck-passing as a lack of research investment that pushes doctors to project their preexisting medical knowledge onto female patients (Dexter 2026, 3). Buck-passing exemplifies how providers ignore women’s symptoms to prioritize existing assumptions, using the understood male body to diagnose a patient’s disease. The problem, therefore, is not that medicine lacks the means to identify endometriosis, but that institutional priorities and gendered assumptions treat conditions that apply across sexes rather than specializations.
+
+Endometriosis treatment reflects the same logic of treating women through existing templates designed to manage pain with symptom-masking tools rather than true cures. In her article, Savin explains that patient Emma’s GP put her on the contraceptive pill at age 13 to mask her symptoms instead of referring her to a specialist who could have recognized the signs and slowed the disease (2025). The social model illuminates that Emma’s care was not designed around her condition, but was an application of preexisting solutions onto female patients. Dexter further supplements this, adding that willful ignorance around endometriosis stems from patriarchal power structures (2026, 6). Dexter’s research and Emma’s experience demonstrate that endometriosis knowledge stems from experiments centering male biology, ignoring women’s needs and treating them as the male default. Because male-default research hasn’t produced curative therapies or non-invasive diagnostics for endometriosis, doctors rely on hormonal suppression to mask rather than treat her symptoms. The solution thus satisfies the social demand to keep Emma functioning under the pretenses of the normalcy project while leaving the underlying disease untreated.
+
+The clash between society’s expectations of women and the institutional biases towards endometriosis research demonstrates that modern approaches to the disease protect a larger political project of female subjugation. One might propose that medical misogyny, the culture which treats women’s health as inferior, explains the points I have suggested in this paper. However, the contradiction I have identified exemplifies that poor endometriosis care is not just a product of medical misogyny, but survives from a structural collision between cultural essentialism (one that confines women’s identity) and healthcare’s desire for universalism and objectivity (one that confines the female body). The male body serves as both an impasse to adequate female care and a template for healthcare. When the flawed, gender-blind system meets a social order that defines women through reproductive endurance, patients are caught in an impossible bind where their systemic symptoms are thrown between specialties for failing to match the male clinical baseline, while their pelvic pain is dismissed as a natural requirement of womanhood.
+
+Either framing, whether socially defined by reproduction or biologically through the male body, means patients are only treated by half their identity. Through the social expectations framing, women’s bodies are acknowledged as different but dismissed as irrelevant. Under the institutional framing, the difference in women’s bodies is ignored as physicians misdiagnose the condition with normative knowledge from male patients and administer treatment based on medical knowledge derived from male bodies. The social model of pathology therefore demands that we examine cultural expectations alongside science, identifying what a purely medical model cannot. That is, endometriosis becomes unlivable not only through biology but through the structures that decide whose pain is investigated and prioritized.
+
+Identifying this contradiction through a social model of pathology explains why policy solutions within institutions and treatment frameworks are insufficient to resolve poor endometriosis care. While the medical model and the advocacy of endometriosis continue to develop, the culture of women’s health applied to endometriosis and the institutional biases that enable systemic ignorance must be resolved. Technological advances may improve endometriosis care, but true progress remains unattainable and misaligned without reconstructing gender-based care.
+
+Works Cited
+
+Berg, Sara. “Endometriosis Is Not Just a Gynecological Disease.” American Medical Association, 25 Mar.
+  2026, https://www.ama-assn.org/delivering-care/public-health/endometriosis-not-just-gynecological-disease. Accessed 25 Oct. 2026.
+
+Dexter, R., et al. “Anything But Endo: Diagnostic Buck-Passing in Endometriosis Diagnosis.” Sociology
+  of Health & Illness, vol. 48, no. 1, 2026, https://doi.org/10.1111/1467-9566.70142. Accessed 25
+  Oct. 2026.
+
+Frederick, Angela. “The Normalcy Project: Managing Disability and Motherhood.” Gender & Society,
+  vol. 31, no. 1, 2017, pp. 100–121. Accessed 25 Oct. 2026.
+
+Novakovic, Bojana. “What It’s Like To Live With Endometriosis: ‘I Was Told The Pain Was In My
+  Head’”. Refinery29. 4 Mar. 2020. https://www.refinery29.com/en-us/living-with-endometriosis.
+  Accessed 25 Oct. 2026.
+
+Savin, Jennifer. “We Have to Stop Belittling Endometriosis: It’s So Much More Than a ‘Bad Period’.”
+  Cosmopolitan, 24 Mar. 2025,
+  https://www.cosmopolitan.com/uk/body/health/a62916568/endometriosis-not-just-bad-period/.
+  Accessed 25 Oct. 2026.
+
+Shakespeare, Tom. “The Social Model of Disability.” The Disability Studies Reader, edited by Lennard J.
+  Davis, 2nd ed., Routledge, 2006, pp. 197–204. Accessed 25 Oct. 2026.

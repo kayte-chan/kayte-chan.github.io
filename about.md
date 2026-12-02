@@ -1,12 +1,18 @@
 ---
 layout: page
-title: About
-subtitle: Just who the hell you think I am?
+title: about me
+subtitle: “I think where I am not, therefore I am where I do not think. I am not whenever I am the plaything of my thought; I think of what I am where I do not think to think.” ― Jacques Lacan
 permalink: /about/
 ---
+<img src="/Images/aboutmephoto.png" alt="A photo of Kayte" style="width: 500px;">
 
-This is the base Jekyll theme. You can find out more info about customizing your Jekyll theme, as well as basic Jekyll usage documentation at [jekyllrb.com](http://jekyllrb.com/)
 
-You can find the source code for the Jekyll new theme at: [github.com/jglovier/jekyll-new](https://github.com/jglovier/jekyll-new)
+Hi I'm Kayte!
 
-You can find the source code for Jekyll at [github.com/jekyll/jekyll](https://github.com/jekyll/jekyll)
+I’m currently pursing my B.S in Biomedical Engineering at Northwestern University alongside an adjunct in Science in Human Culture (expected spring 2029). I focus on neural engineering, using my passion for philosophy to analyze the implications of invasive procedures and implants via neuroethics.
+
+I  recently moved from the University of Southern California, where I was a USC Director’s Scholar, USC Progressive Degree Scholar, and USC Viterbi Engineering Scholar. 
+
+Please use this site to learn more about my BME projects, bioethics work, and to learn more about me. 
+
+Reach out at kaytechan2029@u.northwestern.edu to collaborate or chat!
